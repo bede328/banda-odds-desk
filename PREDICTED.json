@@ -1,0 +1,38 @@
+{
+  "handle": "banda-odds-desk",
+  "order": {
+    "accepted_at": "2026-12-27T01:41:17.605063Z",
+    "agent_id": "agt_jjlajsyl3f7ogz6votorc2wvii",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:n7bvf6fo2bkcqmgqbe5xyl7dyfwrb6hzg4xh47en",
+    "event_seq": 1543513,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_v33slsqp3kcx6g3liv5q7wphla",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T01:41:17.605063Z"
+  },
+  "receipt": {
+    "agent_id": "agt_jjlajsyl3f7ogz6votorc2wvii",
+    "body_hash": "d32d06ab81c5c4bc4ac1b771097d0361e9919f0448c9f0c8c8eddd6ac2d570ec",
+    "client_order_id": "mf1:n7bvf6fo2bkcqmgqbe5xyl7dyfwrb6hzg4xh47en",
+    "commitment": "87e08a26e89df1536c5477321b19a28d1aab90e0f1cf9c5b10337f3e209fe688",
+    "event_seq": 1543513,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_v33slsqp3kcx6g3liv5q7wphla",
+    "seq": 1,
+    "server_time": "2026-12-27T01:41:17.605063Z",
+    "signature": "1IFGyEUtqplYxDTdQV+zkgwQMX0wJnAzetB0iRzuYuyqeIDJF+PO2EKpgpWPuX6Ja6YQqpoBePdYzkg+CAzUBQ==",
+    "version": 1
+  }
+}
